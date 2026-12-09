@@ -82,18 +82,3 @@ fetch('data/vermont_parks.geojson')
     }).addTo(polygonLayer);
   })
   .catch(err => console.error('Error loading parks:', err));
-
-
-// ============================================
-// Step 6: Load line data (Rivers)
-// ============================================
-
-fetch('data/vermont_rivers.geojson')
-  .then(res => res.json())
-  .then(data => {
-    L.geoJSON(data, {
-      pane: 'linePane',
-
-      // Style rivers as blue lines
-      style: {
-        color:
