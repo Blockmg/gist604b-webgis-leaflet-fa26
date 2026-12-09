@@ -4,24 +4,41 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- TODO: Add a page title -->
+  <!-- Page title -->
+  <title>Vermont Green Space Web Map</title>
 
-  <!-- TODO: Add Leaflet CSS -->
-  
-  <!-- TODO: Add Leaflet JavaScript -->
-  
-  <!-- TODO: Add your custom stylesheet -->
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+     integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+     crossorigin=""/>
 
-  <!-- TODO: Add your JavaScript file -->
-  
+  <!-- Leaflet JavaScript (after Leaflet CSS) -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+     integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+     crossorigin=""></script>
+
+  <!-- Custom stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Custom JavaScript (defer so it runs after the map div exists) -->
+  <script src="js/map.js" defer></script>
 </head>
 <body>
 
-  <!-- TODO: Add a header for your page -->
+  <!-- Header -->
+  <header id="page-title">
+    <h1>Vermont Green Space: Parks, Rivers and Schools</h1>
+    <p>Which schools are within a short walk (400 m) of a park? Click a feature for details.</p>
+  </header>
 
-  <!-- TODO: Map container (Leaflet targets this div by ID) -->
-    
-  <!-- TODO: Add a footer for your page -->
-  
+  <!-- Map container (Leaflet targets this div by ID) -->
+  <div id="map"></div>
+
+  <!-- Footer -->
+  <footer id="page-footer">
+    <p>Data: &copy; OpenStreetMap contributors (Geofabrik extract), processed in PostGIS |
+       Maiya Block Ngaybe, GIST 604B &ndash; Open Source GIS, University of Arizona</p>
+  </footer>
+
 </body>
 </html>
